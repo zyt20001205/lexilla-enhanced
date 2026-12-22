@@ -1,0 +1,6 @@
+ 0 400   0   function check(value)
+ 0 400   0       if value then
+ 0 400   0           print("yes")
+ 0 400   0       end
+ 0 400   0   end
+ 0 400   0   

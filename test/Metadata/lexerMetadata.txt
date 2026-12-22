@@ -1584,6 +1584,7 @@ Lexer lout
 
 Lexer lua
     Properties:
+        bool   fold
         bool   fold.compact
     Word Lists:
         Keywords
